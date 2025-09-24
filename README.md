@@ -70,12 +70,14 @@ Users can search for names in a card layout, and if no user is found, a friendly
 
 ---
 
-## Optional Enhancements
+## Demo
 
-- Make search **case-insensitive** for more flexible matching.
-- Highlight matched text in results.
-- Add animations to cards when filtering.
-- Integrate with an external API to fetch dynamic user data.
+**Before Search**
+<img width="1919" height="905" alt="Screenshot 2025-09-24 152754" src="https://github.com/user-attachments/assets/88ae6209-5b30-4de6-a70d-372adb323170" />
+
+**After Search**
+
+<img width="1911" height="898" alt="Screenshot 2025-09-24 165417" src="https://github.com/user-attachments/assets/d88fdcce-47f1-4ec3-bacb-65aea40eb6c6" />
 
 ---
 
